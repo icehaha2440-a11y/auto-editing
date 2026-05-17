@@ -1,0 +1,60 @@
+# 模型文件
+models/
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+*.egg-info/
+
+# 数据库
+chromadb/
+
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 敏感信息
+*.env
+.env
+config.json
+secrets.json
+
+# 输出文件
+*.mp4
+*.wav
+*.srt
+*.ass
+output/
+
+# MiMo TTS 脚本（从外部克隆）
+mimo_tts/
+
+# smart-edit（从外部引用）
+smart-edit/
+
+# 文档
+docs/
+*.md
+!README.md
